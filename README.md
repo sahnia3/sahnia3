@@ -20,7 +20,7 @@ Currently studying Computer Science + Statistics at McMaster University. Previou
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 **[MapleRewards](https://github.com/sahnia3/maplerewards)**
 
@@ -31,7 +31,7 @@ Canadian credit card rewards optimizer. 92 cards, 19 loyalty programs, AI-powere
 27,760 lines of code
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 **[Polymarket Agent](https://github.com/sahnia3/polymarket-agent)**
 
@@ -42,11 +42,24 @@ Autonomous multi-agent trading system for prediction markets. 13 AI agents, 7-ph
 11,844 lines of code
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Flux Trading](https://github.com/sahnia3/Flux-Trading)**
+
+Institutional-grade paper trading platform with real-time market data. Stocks, crypto, forex, indices. WebSocket price feeds, interactive charts, and 4 modules of trading education.
+
+`Go` `Next.js` `PostgreSQL` `WebSocket`
+
+12,400 lines of code
+
+</td>
+<td width="50%" valign="top">
 
 **[Life-OS](https://github.com/sahnia3/life-os)**
 
-Personal operating system dashboard for academics, fitness, habits, and productivity. 8 interconnected modules.
+Personal operating system dashboard for academics, fitness, habits, and productivity. 8 interconnected modules with gamification.
 
 `Next.js` `React` `Supabase` `Tailwind`
 
