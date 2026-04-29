@@ -10,7 +10,7 @@ Toronto, Canada | [adityasahni.com](https://www.adityasahni.com) | [LinkedIn](ht
 
 ---
 
-I build software that solves real problems -- autonomous trading systems, rewards optimization platforms, and productivity tools. I care about clean architecture, rigorous testing, and shipping things that actually work.
+I build software that solves real problems — autonomous trading systems, rewards optimization platforms, audio fingerprinting engines, and machine-learning interpretability tools. I care about clean architecture, rigorous testing, and shipping things that actually work.
 
 Currently studying Computer Science + Statistics at McMaster University. Previously a Software Engineer Co-op at TD Bank, where I automated ETL pipelines and built data infrastructure.
 
@@ -24,7 +24,7 @@ Currently studying Computer Science + Statistics at McMaster University. Previou
 
 **[MapleRewards](https://github.com/sahnia3/maplerewards)**
 
-Canadian credit card rewards optimizer. 92 cards, 19 loyalty programs, AI-powered recommendations via Claude API.
+Canada's first native credit card rewards optimizer. 92 cards, 19 loyalty programs, AI-powered recommendations via Claude API.
 
 `Go` `Next.js` `PostgreSQL` `Redis`
 
@@ -35,11 +35,11 @@ Canadian credit card rewards optimizer. 92 cards, 19 loyalty programs, AI-powere
 
 **[Polymarket Agent](https://github.com/sahnia3/polymarket-agent)**
 
-Autonomous multi-agent trading system for prediction markets. 13 AI agents, 7-phase pipeline, quarter-Kelly position sizing.
+Autonomous prediction-market trading bot. Two pipelines: 139-member weather ensemble + macro / Fed-rate. Net-positive P&L since V3 cutover.
 
-`Python` `Claude API` `Polymarket`
+`Python` `Polymarket CLOB` `Open-Meteo` `FRED`
 
-11,844 lines of code
+11,800+ lines of code
 
 </td>
 </tr>
@@ -48,11 +48,59 @@ Autonomous multi-agent trading system for prediction markets. 13 AI agents, 7-ph
 
 **[Flux Trading](https://github.com/sahnia3/Flux-Trading)**
 
-Institutional-grade paper trading platform with real-time market data. Stocks, crypto, forex, indices. WebSocket price feeds, interactive charts, and 4 modules of trading education.
+Institutional-grade paper trading platform with real-time market data. 2,100+ assets across stocks, crypto, forex, indices. WebSocket price feeds, candlestick charts, four modules of trading education.
 
 `Go` `Next.js` `PostgreSQL` `WebSocket`
 
 12,400 lines of code
+
+</td>
+<td width="50%" valign="top">
+
+**[SonicID](https://github.com/sahnia3/sonicid)**
+
+Shazam-style audio fingerprinting engine, built from scratch. Wang 2003 algorithm. 141 ms median query latency. Browser captures raw PCM via AudioWorklet to bypass MediaRecorder quirks.
+
+`Go` `Python` `FastAPI` `Next.js` `PostgreSQL`
+
+3,400 lines of code
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[raft-go](https://github.com/sahnia3/raft-go)**
+
+A from-scratch implementation of the Raft consensus algorithm. Three-node replicated KV store with leader election, log replication, and 300 ms failover. Standard library only — zero dependencies.
+
+`Go` `HTTP/JSON RPC` `Distributed Systems`
+
+1,300 lines of code
+
+</td>
+<td width="50%" valign="top">
+
+**[sae-gpt2](https://github.com/sahnia3/sae-gpt2)**
+
+Sparse Autoencoder trained on GPT-2 residual-stream activations. Reproduces the Anthropic / Bricken 2023 SAE recipe. Decomposes dense polysemantic activations into interpretable monosemantic features.
+
+`PyTorch` `HuggingFace` `Apple Silicon MPS`
+
+630 lines of code
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Polymarket Analytics](https://github.com/sahnia3/polymarket-analytics)**
+
+Modern data-stack analytics over the Polymarket trading bot. dbt models 145 trades into 10 marts; Streamlit renders calibration diagrams, P&L attribution, and decision-funnel breakdowns.
+
+`dbt` `DuckDB` `Streamlit` `Python`
+
+1,000 lines of code
 
 </td>
 <td width="50%" valign="top">
@@ -71,29 +119,31 @@ Personal operating system dashboard for academics, fitness, habits, and producti
 
 ### Experience
 
-**TD Bank** -- Software Engineer Co-op
+**TD Bank** — Software Engineer Co-op  *(Sept 2025 – Dec 2025)*
 - Built ETL pipeline automation that eliminated 90% of manual data processing
 - Designed SQL stored procedures for enterprise user security categorization
 - Created Power BI dashboards serving cross-functional teams
 
-**Axesouar Jewellery** -- Full-Stack Developer (Freelance)
+**Axesouar Jewellery** — Full-Stack Developer (Freelance)  *(Jan 2025 – Mar 2025)*
 - Shipped a React/Node.js e-commerce platform managing 120+ SKUs
-- Achieved 60% improvement in page load performance
+- Achieved 60% improvement in page load performance via asset optimization
 
-**DocOnline Health India** -- Software Developer
+**DocOnline Health India** — Software Developer  *(May 2024 – Sep 2024)*
 - Built medical data aggregation platform with REST APIs on AWS (EC2, S3, Lambda)
+- Integrated unit tests into the CI/CD pipeline with GitHub Actions
 
 ---
 
 ### Tech Stack
 
 ```
-Backend        Go, Python, Node.js
-Frontend       Next.js, React, TypeScript, Tailwind CSS, Framer Motion
-Databases      PostgreSQL, Redis, SQLite, Supabase, MongoDB
-Infrastructure AWS (EC2, S3, Lambda), Docker, Vercel
-AI/ML          Claude API, TensorFlow, multi-agent orchestration
-Other          Git, WebSockets, JWT, OAuth, Stripe
+Backend          Go, Python, Node.js
+Frontend         Next.js, React, TypeScript, Tailwind CSS, Framer Motion
+Databases        PostgreSQL, Redis, SQLite, DuckDB, Supabase, MongoDB
+Infrastructure   AWS (EC2, S3, Lambda), Docker, Vercel
+ML / AI          PyTorch, HuggingFace Transformers, Claude API, multi-agent systems
+Data             dbt, Streamlit, Plotly, NumPy, SciPy, librosa
+Other            Git, WebSockets, JWT, OAuth, Stripe, gRPC
 ```
 
 ---
@@ -105,15 +155,16 @@ Other          Git, WebSockets, JWT, OAuth, Stripe
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Open to opportunities** -- freelance, contract, or full-time.
+**Open to opportunities** — Summer 2026 SWE / ML / Data Science / Quant co-ops and internships.
 
 sahni.aditya5096@gmail.com
 
 </div>
-
