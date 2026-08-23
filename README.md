@@ -162,6 +162,8 @@ Other            Git, WebSockets, JWT, OAuth, Stripe, gRPC
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+[![Link Check](https://github.com/sahnia3/sahnia3/actions/workflows/link-check.yml/badge.svg)](https://github.com/sahnia3/sahnia3/actions/workflows/link-check.yml)
 
 **Open to opportunities** — Summer 2026 SWE / ML / Data Science / Quant co-ops and internships.
 
