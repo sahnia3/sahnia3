@@ -1,0 +1,9 @@
+{
+  "ignorePatterns": [
+    {
+      "_comment": "LinkedIn returns HTTP 999 to any non-browser client, so the checker reports a live profile as dead. Ignore it; every other link stays checked.",
+      "pattern": "^https://www\\.linkedin\\.com/"
+    }
+  ],
+  "aliveStatusCodes": [200, 206, 301, 302, 308]
+}

@@ -20,3 +20,4 @@ jobs:
           use-quiet-mode: 'yes'
           check-modified-files-only: 'no'
           file-path: 'README.md'
+          config-file: '.github/mlc_config.json'
