@@ -1,0 +1,14 @@
+{
+  // A GitHub profile README is a layout, not a document: centered <div>s,
+  // <table> grids and badge rows are the entire genre. The stock ruleset
+  // flagged 33 violations that are all deliberate formatting, which made the
+  // lint permanently red and therefore useless. Disable the layout rules,
+  // keep everything that catches real mistakes (broken lists, bad code
+  // fences, duplicate headings, trailing whitespace).
+  "config": {
+    "MD001": false, // heading increments — decorative headings jump levels on purpose
+    "MD013": false, // line length — badge and link rows cannot wrap
+    "MD033": false, // inline HTML — the whole point of a profile README
+    "MD041": false  // first line must be H1 — first line is a centered <div>
+  }
+}

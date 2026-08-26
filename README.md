@@ -120,15 +120,18 @@ Personal operating system dashboard for academics, fitness, habits, and producti
 ### Experience
 
 **TD Bank** — Software Engineer Co-op  *(Sept 2025 – Dec 2025)*
+
 - Built ETL pipeline automation that eliminated 90% of manual data processing
 - Designed SQL stored procedures for enterprise user security categorization
 - Created Power BI dashboards serving cross-functional teams
 
 **Axesouar Jewellery** — Full-Stack Developer (Freelance)  *(Jan 2025 – Mar 2025)*
+
 - Shipped a React/Node.js e-commerce platform managing 120+ SKUs
 - Achieved 60% improvement in page load performance via asset optimization
 
 **DocOnline Health India** — Software Developer  *(May 2024 – Sep 2024)*
+
 - Built medical data aggregation platform with REST APIs on AWS (EC2, S3, Lambda)
 - Integrated unit tests into the CI/CD pipeline with GitHub Actions
 
@@ -136,7 +139,7 @@ Personal operating system dashboard for academics, fitness, habits, and producti
 
 ### Tech Stack
 
-```
+```text
 Backend          Go, Python, Node.js
 Frontend         Next.js, React, TypeScript, Tailwind CSS, Framer Motion
 Databases        PostgreSQL, Redis, SQLite, DuckDB, Supabase, MongoDB
@@ -167,6 +170,6 @@ Other            Git, WebSockets, JWT, OAuth, Stripe, gRPC
 
 **Open to opportunities** — Summer 2026 SWE / ML / Data Science / Quant co-ops and internships.
 
-sahni.aditya5096@gmail.com
+<sahni.aditya5096@gmail.com>
 
 </div>
