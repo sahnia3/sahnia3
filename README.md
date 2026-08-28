@@ -151,6 +151,14 @@ Other            Git, WebSockets, JWT, OAuth, Stripe, gRPC
 
 ---
 
+### About This Repository
+
+- This repo is `sahnia3/sahnia3` — the special repo name matching my GitHub username, which GitHub renders as my profile README. It's not a product codebase.
+- Runs two CI checks on every push/PR: markdownlint (`.github/workflows/markdownlint.yml`) enforces consistent Markdown, and link-check (`.github/workflows/link-check.yml`) catches dead links in README.md.
+- Run the lint check locally: `npx markdownlint-cli2 '**/*.md'`
+
+---
+
 <div align="center">
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
